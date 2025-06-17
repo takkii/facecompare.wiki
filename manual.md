@@ -61,3 +61,21 @@ finally:
 ※ Install the library and then create the above python file.
 
 > We scientifically verify whether the two images are of the same person.
+
+```markdown
+When using facecompare on PyPi, there was a package name collision.
+This has been refactored.
+```
+
+```python
+# 2 line
+import golden_eagle as ga
+
+# 64 line
+print("facecompare_version: " + ga.__version__)
+
+# 67 line
+ga.compare_before_after(my_before, my_after)
+```
+
+※ Please apply the above changes when using the PyPi package.
