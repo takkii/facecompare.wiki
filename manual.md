@@ -62,10 +62,9 @@ finally:
 
 > We scientifically verify whether the two images are of the same person.
 
-```markdown
-When using facecompare on PyPi, there was a package name collision.
-This has been refactored.
-```
+### When using facecompare on PyPi, there was a package name collision.
+
+#### This has been refactored.
 
 ```python
 # 2 line
