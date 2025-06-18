@@ -82,6 +82,8 @@ ga.compare_before_after(my_before, my_after)
 #### ENV
 
 ```markdown
+pip3 install golden-eagle
+
 git clone https://github.com/takkii/facecompare.git
 
 cd facecompare
