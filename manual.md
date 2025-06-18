@@ -78,3 +78,15 @@ ga.compare_before_after(my_before, my_after)
 ```
 
 ※ Please apply the above changes when using the PyPi package.
+
+#### ENV
+
+```markdown
+git clone https://github.com/takkii/facecompare.git
+
+cd facecompare
+
+pip3 install -r requirements.txt
+```
+
+※ When using the PyPi package, please apply requirements.txt.
