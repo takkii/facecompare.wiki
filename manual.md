@@ -67,13 +67,13 @@ finally:
 #### This has been refactored.
 
 ```python
-# 2 line, import facecompare as fc
+# import facecompare as fc
 import golden_eagle as ga
 
-# 64 line, print("facecompare_version: " + fc.__version__)
+# print("facecompare_version: " + fc.__version__)
 print("facecompare_version: " + ga.__version__)
 
-# 67 line, fc.compare_before_after(my_before, my_after)
+# fc.compare_before_after(my_before, my_after)
 ga.compare_before_after(my_before, my_after)
 ```
 
