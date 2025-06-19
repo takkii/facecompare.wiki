@@ -3,8 +3,9 @@
 ```markdown
 The lower the accuracy number,
 the closer it is to the real person,
-but a number of 0 means it's not even the same photo.
 ```
+
+※ The accuracy will never be 0 even for the same photo.
 
 #### How to use
 
