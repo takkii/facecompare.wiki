@@ -1,7 +1,7 @@
 ### Getting started
 
 ```markdown
-The lower the accuracy number, the closer it is to the real person.
+The lower the accuracy, the greater the possibility that it is the same person.
 ```
 
 ※ The accuracy will never be 0 even for the same photo.
