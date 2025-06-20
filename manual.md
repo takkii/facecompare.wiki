@@ -90,18 +90,20 @@ ga.compare_before_after(my_before, my_after)
 #### ENV
 
 ```markdown
+# install
 pip3 install golden-eagle
 
-git clone https://github.com/takkii/facecompare.git
+# home directory
+cd $HOME
 
-cd facecompare
+# command line downloads
+curl --output requirements.txt https://raw.githubusercontent.com/takkii/facecompare/refs/heads/main/requirements.txt
 
+# resolved dependency
 pip3 install -r requirements.txt
 
-cd ..
-
-# If you don't need it.
-rm -rf facecompare
+# Delete it as it is not necessary
+rm -rf requirements.txt
 ```
 
 ※ Please also apply requirements.txt, when using pypi packages.
