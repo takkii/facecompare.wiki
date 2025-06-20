@@ -102,7 +102,7 @@ curl --output requirements.txt https://raw.githubusercontent.com/takkii/facecomp
 # resolved dependency
 pip3 install -r requirements.txt
 
-# Delete it as it is not necessary
+# delete it as it is not necessary
 rm -rf requirements.txt
 ```
 
