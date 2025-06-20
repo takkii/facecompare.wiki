@@ -79,7 +79,7 @@ finally:
 import golden_eagle as ga
 
 # print("facecompare_version: " + fc.__version__)
-print("facecompare_version: " + ga.__version__)
+print("golden-eagle_version: " + ga.__version__)
 
 # fc.compare_before_after(my_before, my_after)
 ga.compare_before_after(my_before, my_after)
