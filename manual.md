@@ -99,4 +99,4 @@ cd facecompare
 pip3 install -r requirements.txt
 ```
 
-※ When using the PyPi package, please apply requirements.txt.
+※ Please also apply requirements.txt, when using pypi packages.
