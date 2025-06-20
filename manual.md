@@ -97,6 +97,11 @@ git clone https://github.com/takkii/facecompare.git
 cd facecompare
 
 pip3 install -r requirements.txt
+
+cd ..
+
+# If you don't need it.
+rm -rf facecompare
 ```
 
 ※ Please also apply requirements.txt, when using pypi packages.
