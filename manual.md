@@ -6,6 +6,12 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ The accuracy will never be 0 even for the same photo.
 
+~~This image is of the person himself.~~
+
+> Contents of the output message after face recognition comparison.
+
+※ To avoid confusion, I changed it to ⭕️❎️.
+
 #### How to use
 
 ```python
@@ -51,6 +57,9 @@ class Face(threading.Thread):
         # Accuracy assessment.
         fc.compare_before_after(my_before, my_after)
 
+        # Face coordinate.
+        print("Before Image, Get face coordinates  :" + str(lo_before))
+        print("After Image, Get face coordinates :" + str(lo_after))
 
 try:
     thread = Face()
