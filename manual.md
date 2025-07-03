@@ -6,6 +6,8 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ The accuracy will never be 0 even for the same photo.
 
+#### golden-eagle (v1.0.2 ~)
+
 ~~This image is of the person himself.~~
 
 > Contents of the output message after face recognition comparison.
