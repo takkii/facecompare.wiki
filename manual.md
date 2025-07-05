@@ -14,6 +14,18 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ To avoid confusion, I changed it to ⭕️❎️.
 
+#### golden-eagle (v1.0.3 ~)
+
+```markdown
+Which face detection model to use.
+“hog” is less accurate but faster on CPUs.
+“cnn” is a more accurate deep-learning model,
+which is GPU/CUDA accelerated (if available).
+The default is “hog”.
+```
+
+[face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
+
 #### How to use
 
 ```python
@@ -39,8 +51,9 @@ class Face(threading.Thread):
                 os.path.expanduser('~/images/myself.gif'))
             my_after = face_recognition.load_image_file(
                 os.path.expanduser('~/images/myself2.gif'))
-            lo_before = face_recognition.face_locations(my_before, model='hog')
-            lo_after = face_recognition.face_locations(my_after, model='hog')
+            # The default is “hog”.
+            lo_before = face_recognition.face_locations(my_before, model='cnn')
+            lo_after = face_recognition.face_locations(my_after, model='cnn')
         # WSL2 Env.
         elif os.path.exists(
                 os.path.expanduser(
@@ -51,8 +64,9 @@ class Face(threading.Thread):
             my_after = face_recognition.load_image_file(
                 os.path.expanduser(
                     '/mnt/c/Users/username/images/myself2.gif'))
-            lo_before = face_recognition.face_locations(my_before, model='hog')
-            lo_after = face_recognition.face_locations(my_after, model='hog')
+            # The default is “hog”.
+            lo_before = face_recognition.face_locations(my_before, model='cnn')
+            lo_after = face_recognition.face_locations(my_after, model='cnn')
         # Config Folder not found.
         else:
             raise ValueError("None, Please Check the Config Folder")
