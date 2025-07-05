@@ -24,6 +24,14 @@ which is GPU/CUDA accelerated (if available).
 The default is “hog”.
 ```
 
+```python
+...
+# The default is “hog”.
+lo_before = face_recognition.face_locations(my_before, model='cnn')
+lo_after = face_recognition.face_locations(my_after, model='cnn')
+...
+```
+
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
 #### How to use
