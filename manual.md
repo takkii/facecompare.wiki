@@ -126,22 +126,32 @@ class Face(threading.Thread):
             'chin': '下顎'
         }
 
-        fig, bx = plt.subplots(figsize=(7, 7))
+        fig = plt.figure('Yourself before picture image.',
+                         figsize=(7, 7),
+                         facecolor='lightskyblue',
+                         layout='constrained')
+        bx = fig.add_subplot()
         bx.imshow(my_before)
         bx.set_axis_off()
         for face in eye_b:
             for name, points in face.items():
                 points = np.array(points)
+
                 bx.plot(points[:, 0],
                         points[:, 1],
                         'o-',
                         ms=3,
                         label=jp_names[name])
                 bx.legend(fontsize=14)
+                bx.set_title('Face Recognition Range')
 
         plt.show()
 
-        fig, ax = plt.subplots(figsize=(7, 7))
+        fig = plt.figure('Yourself after picture image.',
+                         figsize=(7, 7),
+                         facecolor='deeppink',
+                         layout='constrained')
+        ax = fig.add_subplot()
         ax.imshow(my_after)
         ax.set_axis_off()
         for face in eye_a:
@@ -153,9 +163,9 @@ class Face(threading.Thread):
                         ms=3,
                         label=jp_names[name])
                 ax.legend(fontsize=14)
+                ax.set_title('Face Recognition Range')
 
         plt.show()
-
 
 # try ~ except ~ finally.
 try:
