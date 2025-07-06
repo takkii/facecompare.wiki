@@ -39,11 +39,12 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 ```python
 import facecompare as fc
 import face_recognition
+import japanize_matplotlib
 import gc
+import matplotlib.pyplot as plt
+import numpy as np
 import os
 import threading
-
-from typing import Optional
 
 
 class Face(threading.Thread):
@@ -62,6 +63,16 @@ class Face(threading.Thread):
             # The default is “hog”.
             lo_before = face_recognition.face_locations(my_before, model='cnn')
             lo_after = face_recognition.face_locations(my_after, model='cnn')
+
+            # A list of dicts of face feature locations (eyes, nose, etc)
+            # model – Optional - which model to use.
+            # “large” (default) or “small”.
+            eye_b = face_recognition.face_landmarks(my_before,
+                                                    lo_before,
+                                                    model='small')
+            eye_a = face_recognition.face_landmarks(my_after,
+                                                    lo_after,
+                                                    model='small')
         # WSL2 Env.
         elif os.path.exists(
                 os.path.expanduser(
@@ -75,24 +86,80 @@ class Face(threading.Thread):
             # The default is “hog”.
             lo_before = face_recognition.face_locations(my_before, model='cnn')
             lo_after = face_recognition.face_locations(my_after, model='cnn')
+
+            # A list of dicts of face feature locations (eyes, nose, etc)
+            # model – Optional - which model to use.
+            # “large” (default) or “small”.
+            eye_b = face_recognition.face_landmarks(my_before, lo_before)
+            eye_a = face_recognition.face_landmarks(my_after, lo_after)
+
         # Config Folder not found.
         else:
             raise ValueError("None, Please Check the Config Folder")
 
         # facecompare version.
-        print("facecompare_version: " + fc.__version__)
+        print("golden-eagle_version: " + ga.__version__)
 
         # Accuracy assessment.
-        fc.compare_before_after(my_before, my_after)
+        ga.compare_before_after(my_before, my_after)
 
         # Face coordinate.
         print("Before Image, Get face coordinates  :" + str(lo_before))
         print("After Image, Get face coordinates :" + str(lo_after))
 
+        # Get eyes coordinates
+        print("Before Image, Get eyes coordinates  :" + str(eye_b))
+        # print("After Image, Get eyes coordinates :" + str(eye_a))
+
+        # 日本語訳
+        jp_names = {
+            'nose_bridge': '鼻筋',
+            'nose_tip': '鼻先',
+            'top_lip': '上唇',
+            'bottom_lip': '下唇',
+            'left_eye': '左目',
+            'right_eye': '左目',
+            'left_eyebrow': '左眉毛',
+            'right_eyebrow': '右眉毛',
+            'chin': '下顎'
+        }
+
+        fig, bx = plt.subplots(figsize=(7, 7))
+        bx.imshow(my_before)
+        bx.set_axis_off()
+        for face in eye_b:
+            for name, points in face.items():
+                points = np.array(points)
+                bx.plot(points[:, 0],
+                        points[:, 1],
+                        'o-',
+                        ms=3,
+                        label=jp_names[name])
+                bx.legend(fontsize=14)
+
+        plt.show()
+
+        fig, ax = plt.subplots(figsize=(7, 7))
+        ax.imshow(my_after)
+        ax.set_axis_off()
+        for face in eye_a:
+            for name, points in face.items():
+                points = np.array(points)
+                ax.plot(points[:, 0],
+                        points[:, 1],
+                        'o-',
+                        ms=3,
+                        label=jp_names[name])
+                ax.legend(fontsize=14)
+
+        plt.show()
+
+
+# try ~ except ~ finally.
 try:
     thread = Face()
     thread.run()
-# Custom Exception.
+# Custom Exception, raise throw.
 except ValueError as ext:
     print(ext)
     raise RuntimeError from None
