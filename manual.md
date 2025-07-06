@@ -34,7 +34,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### How to use
+#### How to use (Updated_ChangeLog: 2025/07/07)
 
 > If it doesn't work, please fix the python code yourself.
 
@@ -100,10 +100,10 @@ class Face(threading.Thread):
             raise ValueError("None, Please Check the Config Folder")
 
         # facecompare version.
-        print("golden-eagle_version: " + ga.__version__)
+        print("facecompare_version: " + fc.__version__)
 
         # Accuracy assessment.
-        ga.compare_before_after(my_before, my_after)
+        fc.compare_before_after(my_before, my_after)
 
         # Face coordinate.
         print("Before Image, Get face coordinates  :" + str(lo_before))
