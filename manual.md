@@ -36,6 +36,8 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 #### How to use
 
+> If it doesn't work, please fix the python code yourself.
+
 ```python
 import facecompare as fc
 import face_recognition
