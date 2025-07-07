@@ -24,10 +24,6 @@ which is GPU/CUDA accelerated (if available).
 The default is “hog”.
 ```
 
-#### golden-eagle (v1.0.4 ~)
-
-> The functions have been separated.
-
 ```python
 ...
 # The default is “hog”.
@@ -38,13 +34,15 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### How to use (ChangeLog: 2025/07/07)
+#### How to use, (ChangeLog: 2025/07/07) golden-eagle (v1.0.4 ~)
+
+> The functions have been separated.
 
 > If it doesn't work, please fix the python code yourself.
 
 ```python
 import cv2
-import facecompare as fc
+import golden_eagle as ga
 import face_recognition
 import japanize_matplotlib
 import gc
@@ -106,11 +104,11 @@ class Face(threading.Thread):
         else:
             raise ValueError("None, Please Check the Config Folder")
 
-        # facecompare version.
-        print("facecompare_version: " + fc.__version__)
+        # golden-eagle version.
+        print("golden-eagle_version: " + ga.__version__)
 
         # Accuracy assessment.
-        fc.compare_before_after(my_before, my_after)
+        ga.compare_before_after(my_before, my_after)
 
         # Face coordinate.
         print("Before Image, Get face coordinates  :" + str(lo_before))
