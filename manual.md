@@ -24,6 +24,10 @@ which is GPU/CUDA accelerated (if available).
 The default is “hog”.
 ```
 
+#### golden-eagle (v1.0.4 ~)
+
+> The functions have been separated.
+
 ```python
 ...
 # The default is “hog”.
@@ -34,7 +38,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### How to use (Updated_ChangeLog: 2025/07/07)
+#### How to use (ChangeLog: 2025/07/07)
 
 > If it doesn't work, please fix the python code yourself.
 
@@ -114,6 +118,17 @@ class Face(threading.Thread):
         # Get around the face
         print("Before Image, Get around the face :" + str(around_the_face_b))
         # print("After Image, Get around the face :" + str(around_the_face_a))
+
+        # Use dlib, face recognition.
+        cv2.startWindowThread()
+        # Use face recognition after/before.
+        cv2.imshow('Yourself before picture image.', my_before)
+        cv2.imshow('Yourself after picture image.', my_after)
+        # Window closes in 8 seconds
+        cv2.waitKey(15000)
+        cv2.waitKey(1)
+        cv2.destroyAllWindows()
+        cv2.waitKey(1)
 
         # 日本語訳
         jp_names = {
