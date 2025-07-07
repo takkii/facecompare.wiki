@@ -69,12 +69,12 @@ class Face(threading.Thread):
             # A list of dicts of face feature locations (eyes, nose, etc)
             # model – Optional - which model to use.
             # “large” (default) or “small”.
-            eye_b = face_recognition.face_landmarks(my_before,
-                                                    lo_before,
-                                                    model='small')
-            eye_a = face_recognition.face_landmarks(my_after,
-                                                    lo_after,
-                                                    model='small')
+            around_the_face_b = face_recognition.face_landmarks(my_before,
+                                                                lo_before,
+                                                                model='small')
+            around_the_face_a = face_recognition.face_landmarks(my_after,
+                                                                lo_after,
+                                                                model='small')
         # WSL2 Env.
         elif os.path.exists(
                 os.path.expanduser(
@@ -92,8 +92,11 @@ class Face(threading.Thread):
             # A list of dicts of face feature locations (eyes, nose, etc)
             # model – Optional - which model to use.
             # “large” (default) or “small”.
-            eye_b = face_recognition.face_landmarks(my_before, lo_before)
-            eye_a = face_recognition.face_landmarks(my_after, lo_after)
+            # “large” (default) or “small”.
+            around_the_face_b = face_recognition.face_landmarks(
+                my_before, lo_before)
+            around_the_face_a = face_recognition.face_landmarks(
+                my_after, lo_after)
 
         # Config Folder not found.
         else:
@@ -109,9 +112,9 @@ class Face(threading.Thread):
         print("Before Image, Get face coordinates  :" + str(lo_before))
         print("After Image, Get face coordinates :" + str(lo_after))
 
-        # Get eyes coordinates
-        print("Before Image, Get eyes coordinates  :" + str(eye_b))
-        # print("After Image, Get eyes coordinates :" + str(eye_a))
+        # Get around the face
+        print("Before Image, Get around the face :" + str(around_the_face_b))
+        # print("After Image, Get around the face :" + str(around_the_face_a))
 
         # 日本語訳
         jp_names = {
@@ -133,7 +136,7 @@ class Face(threading.Thread):
         bx = fig.add_subplot()
         bx.imshow(my_before)
         bx.set_axis_off()
-        for face in eye_b:
+        for face in around_the_face_b:
             for name, points in face.items():
                 points = np.array(points)
 
@@ -154,7 +157,7 @@ class Face(threading.Thread):
         ax = fig.add_subplot()
         ax.imshow(my_after)
         ax.set_axis_off()
-        for face in eye_a:
+        for face in around_the_face_a:
             for name, points in face.items():
                 points = np.array(points)
                 ax.plot(points[:, 0],
