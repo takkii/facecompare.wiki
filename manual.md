@@ -204,21 +204,6 @@ finally:
 
 ### When using facecompare on PyPi, there was a package name collision.
 
-#### This has been refactored.
-
-```python
-# import facecompare as fc
-import golden_eagle as ga
-
-# print("facecompare_version: " + fc.__version__)
-print("golden-eagle_version: " + ga.__version__)
-
-# fc.compare_before_after(my_before, my_after)
-ga.compare_before_after(my_before, my_after)
-```
-
-※ Please apply the above changes when using the PyPi package.
-
 #### ENV
 
 ```markdown
