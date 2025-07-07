@@ -43,6 +43,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 > If it doesn't work, please fix the python code yourself.
 
 ```python
+import cv2
 import facecompare as fc
 import face_recognition
 import japanize_matplotlib
