@@ -121,7 +121,7 @@ class Face(threading.Thread):
 
         # Use dlib, face recognition.
         cv2.startWindowThread()
-        # Use face recognition after/before.
+        # Use face recognition my_after/my_before.
         cv2.imshow('Yourself before picture image.', my_before)
         cv2.imshow('Yourself after picture image.', my_after)
         # Window closes in 8 seconds
