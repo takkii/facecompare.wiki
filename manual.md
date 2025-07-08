@@ -6,7 +6,7 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ The accuracy will never be 0 even for the same photo.
 
-#### golden-eagle (v1.0.2 ~)
+#### golden-eagle (v1.0.2)
 
 ~~This image is of the person himself.~~
 
@@ -14,7 +14,7 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ To avoid confusion, I changed it to ⭕️❎️.
 
-#### golden-eagle (v1.0.3 ~)
+#### golden-eagle (v1.0.3)
 
 ```markdown
 Which face detection model to use.
@@ -34,9 +34,17 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### How to use, (ChangeLog: 2025/07/07) golden-eagle (v1.0.4 ~)
+#### How to use, (ChangeLog: 2025/07/07) golden-eagle (v1.0.4)
 
 > The functions have been separated.
+
+#### golden-eagle (v1.0.5)
+
+- Exceptions are raised when the accuracy of facial photos is below 0.32.
+
+- Print debug, ⭕️❎️ has been removed.
+
+※ Please use this library to evaluate the accuracy of facial photos and ensure their reliability.
 
 > If it doesn't work, please fix the python code yourself.
 
@@ -109,6 +117,16 @@ class Face(threading.Thread):
 
         # Accuracy assessment.
         ga.compare_before_after(my_before, my_after)
+
+        # The data is processed as a feature quantity.
+        en_b = face_recognition.face_encodings(my_before)[0]
+        en_a = face_recognition.face_encodings(my_after)[0]
+        face_d: npt.NDArray = face_recognition.face_distance([en_b], en_a)
+        hyoka: npt.DTypeLike = (np.floor(face_d * 1000).astype(int) / 1000)
+
+        # Accuracy evaluation, no face photo editing.
+        accuracy = "accuracy:" + str(hyoka)
+        print(accuracy)
 
         # Face coordinate.
         print("Before Image, Get face coordinates  :" + str(lo_before))
