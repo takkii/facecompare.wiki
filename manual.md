@@ -34,7 +34,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### How to use, (ChangeLog: 2025/07/07) golden-eagle (v1.0.4)
+#### (ChangeLog: 2025/07/07) golden-eagle (v1.0.4)
 
 > The functions have been separated.
 
@@ -47,6 +47,10 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 ※ Please use this library to evaluate the accuracy of facial photos and ensure their reliability.
 
 > If it doesn't work, please fix the python code yourself.
+
+### how to use
+
+> run.py
 
 ```python
 import cv2
@@ -217,6 +221,8 @@ finally:
     # GC collection.
     gc.collect()
 ```
+
+> python run.py
 
 ※ Install the library and then create the above python file.
 
