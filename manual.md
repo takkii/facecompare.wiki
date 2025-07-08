@@ -142,6 +142,7 @@ class Face(threading.Thread):
             'chin': '下顎'
         }
 
+        # my_before load image, Plotting face recognition with matplotlib.
         fig = plt.figure('Yourself before picture image.',
                          figsize=(7, 7),
                          facecolor='lightskyblue',
@@ -163,6 +164,7 @@ class Face(threading.Thread):
 
         plt.show()
 
+        # my_after load images, Plotting face recognition with matplotlib.
         fig = plt.figure('Yourself after picture image.',
                          figsize=(7, 7),
                          facecolor='deeppink',
