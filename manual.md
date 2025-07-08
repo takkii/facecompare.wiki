@@ -125,7 +125,7 @@ class Face(threading.Thread):
         # golden-eagle version.
         print("golden-eagle_version: " + ga.__version__)
 
-        # Accuracy assessment.
+        # Guarantee of reliability.
         ga.compare_before_after(my_before, my_after)
 
         # The data is processed as a feature quantity.
