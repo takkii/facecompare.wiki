@@ -6,6 +6,12 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ The accuracy will never be 0 even for the same photo.
 
+> I did a face comparison based on the resume photos used in job hunting for people in their 20s to early 40s. 
+
+> If the accuracy was not kept below 0.31, the results would look like someone else's face,
+
+> even if it was my own face. However, this is my personal opinion.
+
 #### golden-eagle (v1.0.2)
 
 ~~This image is of the person himself.~~
@@ -40,7 +46,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 #### golden-eagle (v1.0.5)
 
-- Exceptions are raised when the accuracy of facial photos is below 0.32.
+- Accuracy evaluation: An exception will be thrown if the accuracy is greater than 0.32.
 
 - Print debug, ⭕️❎️ has been removed.
 
