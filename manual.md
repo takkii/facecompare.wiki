@@ -54,6 +54,8 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 > If it doesn't work, please fix the python code yourself.
 
+※ Tested, run.py on WSL2.
+
 ### how to use
 
 > run.py
