@@ -1,4 +1,6 @@
-### Getting started
+### Golden-Eagle
+
+#### Getting started
 
 ```markdown
 The lower the accuracy, the greater the possibility that it is the same person.
@@ -12,7 +14,7 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 > even if it was my own face. However, this is my personal opinion.
 
-#### golden-eagle (v1.0.2)
+#### v1.0.2
 
 ~~This image is of the person himself.~~
 
@@ -20,7 +22,7 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 ※ To avoid confusion, I changed it to ⭕️❎️.
 
-#### golden-eagle (v1.0.3)
+#### v1.0.3
 
 ```markdown
 Which face detection model to use.
@@ -40,11 +42,11 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### (ChangeLog: 2025/07/07) golden-eagle (v1.0.4)
+#### ChangeLog: 2025/07/07, v1.0.4
 
 > The functions have been separated.
 
-#### golden-eagle (v1.0.5 ~ v1.0.5.1)
+#### v1.0.5 ~ v1.0.5.1
 
 - Accuracy evaluation: An exception will be thrown if the accuracy is greater than 0.32.
 
