@@ -44,11 +44,15 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 > The functions have been separated.
 
-#### golden-eagle (v1.0.5)
+#### golden-eagle (v1.0.5 ~ v1.0.5.1)
 
 - Accuracy evaluation: An exception will be thrown if the accuracy is greater than 0.32.
 
-- Print debug, ⭕️❎️ has been removed.
+- print debug, ⭕️❎️ has been removed.
+
+- Resolve, dependent libraries during installation
+
+- The internal structure has been refactored.
 
 ※ Please use this library to evaluate the accuracy of facial photos and ensure their reliability.
 
