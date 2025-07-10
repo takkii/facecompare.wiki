@@ -1,1 +1,1 @@
-_The MIT License_
+_The MIT License is facecompare / golden-eagle_
