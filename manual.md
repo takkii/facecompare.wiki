@@ -257,4 +257,6 @@ pip3 install -r requirements.txt
 rm -rf requirements.txt
 ```
 
-※ Please also apply requirements.txt, when using pypi packages.
+> If you are using a pypi package and it doesn't work,
+
+※ Try resolving the dependent libraries in requirements.txt.
