@@ -14,4 +14,4 @@ There's no deeper meaning beyond that.
 
 > [学びの杜ののいちカレード](https://www.kaleido-nono1.jp/)
 
-※ 上記場所で、技術本をいくつか読みました。
+※ I read some technical books at the above mentioned places.
