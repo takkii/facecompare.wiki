@@ -44,7 +44,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 [face-recognition_documents](https://face-recognition.readthedocs.io/en/latest/face_recognition.html)
 
-#### ChangeLog: 2025/07/07, v1.0.4
+#### ChangeLog: 2025/07/07(七夕), v1.0.4
 
 > The functions have been separated.
 
