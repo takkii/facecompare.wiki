@@ -52,7 +52,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - print debug, ⭕️❎️ has been removed.
 
-- Resolve, dependent libraries during installation
+- Resolve, Dependent libraries during installation.
 
 - The internal structure has been refactored.
 
