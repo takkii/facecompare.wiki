@@ -16,7 +16,7 @@ The lower the accuracy, the greater the possibility that it is the same person.
 
 #### v1.0.2
 
-~~This image is of the person himself.~~
+~~This image is of the person himself. (v1.0.0 ~ v1.0.1)~~
 
 > Contents of the output message after face recognition comparison.
 
