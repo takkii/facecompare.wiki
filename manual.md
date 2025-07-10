@@ -62,9 +62,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ Tested, run.py on WSL2.
 
-### how to use
-
-> run.py
+#### run.py
 
 ```python
 import cv2
