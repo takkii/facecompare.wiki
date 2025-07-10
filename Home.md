@@ -11,3 +11,7 @@ There's no deeper meaning beyond that.
 [Prefectural bird: Golden eagle](https://www.pref.ishikawa.lg.jp/hakusan/inuwasi/index.html)
 
 ※ I use google translate.
+
+> [学びの杜ののいちカレード](https://www.kaleido-nono1.jp/)
+
+※ 上記場所で、技術本をいくつか読みました。
