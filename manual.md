@@ -2,7 +2,7 @@
 
 - We have subdivided the face recognition system.
 
-※ Change_history: [2025/07/10]
+※ Change_history: [2025/07/13]🆙
 
 #### Getting started
 
