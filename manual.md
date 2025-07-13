@@ -64,6 +64,15 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ Tested, run.py on WSL2. (check: v1.0.0 ~ v1.0.5.1)
 
+#### v1.0.5.1 (Leave it in place)
+
+```markdown
+It can be used for unit testing.
+Purpose, You can check if the person working on it is the same person.
+```
+
+※ It is mainly intended to be used with CI such as GitHub Actions.
+
 #### run.py
 
 ```python
