@@ -71,9 +71,79 @@ It can be used for unit testing.
 Purpose, You can check if the person working on it is the same person.
 ```
 
+> unit/facecompare.py
+
+```python
+import face_recognition
+import golden_eagle as ga
+import gc
+import os
+import threading
+
+
+# face class
+class Face(threading.Thread):
+
+    # use thread
+    def __init__(self):
+        threading.Thread.__init__(self)
+
+    # run method
+    def run(self):
+        # Windows Env.
+        if os.path.exists(os.path.expanduser('~/images/')):
+            # My Face picture in images folder.
+            my_before = face_recognition.load_image_file(
+                os.path.expanduser('~/images/myself.gif'))
+            my_after = face_recognition.load_image_file(
+                os.path.expanduser('~/images/myself2.gif'))
+
+        # WSL2 Env.
+        elif os.path.exists(
+                os.path.expanduser(
+                    '/mnt/c/Users/username/images')):
+            my_before = face_recognition.load_image_file(
+                os.path.expanduser(
+                    '/mnt/c/Users/username/images/myself.gif'))
+            my_after = face_recognition.load_image_file(
+                os.path.expanduser(
+                    '/mnt/c/Users/username/images/myself2.gif'))
+
+        # Image Folder not found.
+        else:
+            raise ValueError("None, Please Check the image Folder")
+
+        # golden-eagle version.
+        print(
+            '-----------------------------------------------------------------'
+        )
+        print('\n')
+        print("golden-eagle_version: " + ga.__version__)
+
+        # Guarantee of reliability.
+        ga.compare_before_after(my_before, my_after)
+
+
+# try ~ except ~ finally.
+try:
+    thread = Face()
+    thread.run()
+# Custom Exception, raise throw.
+except ValueError as ext:
+    print(ext)
+    raise RuntimeError from None
+
+# Once Exec.
+finally:
+    # GC collection.
+    gc.collect()
+```
+
+- Add it to your unit test folder, for example create unit/facecompare.py.
+
 ※ It is mainly intended to be used with CI such as GitHub Actions.
 
-#### run.py
+#### Usually used for operational verification. (run.py)
 
 ```python
 import cv2
