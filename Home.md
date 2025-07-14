@@ -1,3 +1,7 @@
+<div align="right">
+    原文(英語) / <a href="https://github.com/takkii/facecompare/wiki">日本語</a>
+</div>
+
 ### Welcome to the facecompare [wiki](https://github.com/takkii/facecompare/wiki/manual)!
 
 ```markdown
