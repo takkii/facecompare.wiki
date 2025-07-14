@@ -88,16 +88,16 @@ import os
 import threading
 
 
-# face class
+# faceクラス
 class Face(threading.Thread):
 
-    # use thread
+    # スレッドを使用する
     def __init__(self):
         threading.Thread.__init__(self)
 
-    # run method
+    # メソッドが走る
     def run(self):
-        # Windows Env.
+        # Windows環境.
         if os.path.exists(os.path.expanduser('~/images/')):
             # My Face picture in images folder.
             my_before = face_recognition.load_image_file(
@@ -105,7 +105,7 @@ class Face(threading.Thread):
             my_after = face_recognition.load_image_file(
                 os.path.expanduser('~/images/myself2.gif'))
 
-        # WSL2 Env.
+        # WSL2環境.
         elif os.path.exists(
                 os.path.expanduser(
                     '/mnt/c/Users/username/images')):
@@ -116,18 +116,18 @@ class Face(threading.Thread):
                 os.path.expanduser(
                     '/mnt/c/Users/username/images/myself2.gif'))
 
-        # Image Folder not found.
+        # 画像フォルダが見つかりません.
         else:
-            raise ValueError("None, Please Check the image Folder")
+            raise ValueError("なし、画像フォルダを確認してください。")
 
         # golden-eagle version.
         print(
             '-----------------------------------------------------------------'
         )
         print('\n')
-        print("golden-eagle_version: " + ga.__version__)
+        print("イヌワシ_バージョン: " + ga.__version__)
 
-        # Guarantee of reliability.
+        # 信頼性の確保
         ga.compare_before_after(my_before, my_after)
 
 
@@ -135,12 +135,12 @@ class Face(threading.Thread):
 try:
     thread = Face()
     thread.run()
-# Custom Exception, raise throw.
+# カスタム例外をスローします。
 except ValueError as ext:
     print(ext)
     raise RuntimeError from None
 
-# Once Exec.
+# 一度実行します
 finally:
     # GC collection.
     gc.collect()
@@ -170,27 +170,27 @@ class Face(threading.Thread):
         threading.Thread.__init__(self)
 
     def run(self):
-        # Windows Env.
+        # Windows環境
         if os.path.exists(os.path.expanduser('~/images/')):
-            # My Face picture in images folder.
+            # 画像フォルダ内の私の顔写真
             my_before = face_recognition.load_image_file(
                 os.path.expanduser('~/images/myself.gif'))
             my_after = face_recognition.load_image_file(
                 os.path.expanduser('~/images/myself2.gif'))
-            # The default is “hog”.
+            # 初期値は「hog」
             lo_before = face_recognition.face_locations(my_before, model='cnn')
             lo_after = face_recognition.face_locations(my_after, model='cnn')
 
-            # A list of dicts of face feature locations (eyes, nose, etc)
-            # model – Optional - which model to use.
-            # “large” (default) or “small”.
+            # 顔の特徴の位置（目、鼻など）
+            # model – オプション – 使用するモデル。
+            # “large” (初期値) または “small”.
             around_the_face_b = face_recognition.face_landmarks(my_before,
                                                                 lo_before,
                                                                 model='small')
             around_the_face_a = face_recognition.face_landmarks(my_after,
                                                                 lo_after,
                                                                 model='small')
-        # WSL2 Env.
+        # WSL2環境
         elif os.path.exists(
                 os.path.expanduser(
                     '/mnt/c/Users/username/images')):
@@ -200,47 +200,47 @@ class Face(threading.Thread):
             my_after = face_recognition.load_image_file(
                 os.path.expanduser(
                     '/mnt/c/Users/username/images/myself2.gif'))
-            # The default is “hog”.
+            # 初期値は「hog」
             lo_before = face_recognition.face_locations(my_before, model='cnn')
             lo_after = face_recognition.face_locations(my_after, model='cnn')
 
-            # A list of dicts of face feature locations (eyes, nose, etc)
-            # model – Optional - which model to use.
-            # “large” (default) or “small”.
+            # 顔の特徴の位置（目、鼻など）
+            # model – オプション – 使用するモデル。
+            # “large” (初期値) または “small”.
             around_the_face_b = face_recognition.face_landmarks(
                 my_before, lo_before)
             around_the_face_a = face_recognition.face_landmarks(
                 my_after, lo_after)
 
-        # Config Folder not found.
+        # 画像フォルダが見つかりません.
         else:
-            raise ValueError("None, Please Check the Config Folder")
+            raise ValueError("なし、画像フォルダを確認してください。")
 
-        # golden-eagle version.
-        print("golden-eagle_version: " + ga.__version__)
+        # イヌワシ バージョン
+        print("イヌワシ_バージョン: " + ga.__version__)
 
-        # Guarantee of reliability.
+        # 信頼性の確保
         ga.compare_before_after(my_before, my_after)
 
-        # The data is processed as a feature quantity.
+        # データは特徴量として処理します
         en_b = face_recognition.face_encodings(my_before)[0]
         en_a = face_recognition.face_encodings(my_after)[0]
         face_d: npt.NDArray = face_recognition.face_distance([en_b], en_a)
         hyoka: npt.DTypeLike = (np.floor(face_d * 1000).astype(int) / 1000)
 
-        # Accuracy evaluation, no face photo editing.
+        # 精度評価、顔写真編集なし
         accuracy = "accuracy:" + str(hyoka)
         print(accuracy)
 
-        # Face coordinate.
+        # 顔の座標
         print("Before Image, Get face coordinates  :" + str(lo_before))
         print("After Image, Get face coordinates :" + str(lo_after))
 
-        # Get around the face
+        # 顔周り
         print("Before Image, Get around the face :" + str(around_the_face_b))
         # print("After Image, Get around the face :" + str(around_the_face_a))
 
-        # Use dlib, face recognition.
+        # dlib, face recognitionを使用します
         cv2.startWindowThread()
         # Use face recognition my_after/my_before.
         cv2.imshow('Yourself before picture image.', my_before)
@@ -264,7 +264,7 @@ class Face(threading.Thread):
             'chin': '下顎'
         }
 
-        # my_before load image, Plotting face recognition with matplotlib.
+        # my_before画像を読み込み、matplotlibで顔認識を可視化します。
         fig = plt.figure('Yourself before picture image.',
                          figsize=(7, 7),
                          facecolor='lightskyblue',
@@ -286,7 +286,7 @@ class Face(threading.Thread):
 
         plt.show()
 
-        # my_after load images, Plotting face recognition with matplotlib.
+        # my_after画像を読み込み、matplotlibで顔認識を可視化します。
         fig = plt.figure('Yourself after picture image.',
                          figsize=(7, 7),
                          facecolor='deeppink',
@@ -311,12 +311,12 @@ class Face(threading.Thread):
 try:
     thread = Face()
     thread.run()
-# Custom Exception, raise throw.
+# カスタム例外をスローします
 except ValueError as ext:
     print(ext)
     raise RuntimeError from None
 
-# Once Exec.
+# 一度実行します
 finally:
     # GC collection.
     gc.collect()
