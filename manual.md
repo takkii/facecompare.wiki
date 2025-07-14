@@ -117,7 +117,7 @@ class Face(threading.Thread):
 
         # Image Folder not found.
         else:
-            raise ValueError("None, Please Check the image Folder")
+            raise ValueError("None, Please Check the Image Folder")
 
         # golden-eagle version.
         print(
