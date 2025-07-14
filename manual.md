@@ -1,3 +1,7 @@
+<div align="right">
+    origin text (English) / <a href="https://github.com/takkii/facecompare/wiki/manual_ja">Japanese</a>
+</div>
+
 ### Golden-Eagle
 
 - We have subdivided the face recognition system.
