@@ -99,7 +99,7 @@ class Face(threading.Thread):
     def run(self):
         # Windows環境.
         if os.path.exists(os.path.expanduser('~/images/')):
-            # My Face picture in images folder.
+            # 画像フォルダ内の私の顔写真
             my_before = face_recognition.load_image_file(
                 os.path.expanduser('~/images/myself.gif'))
             my_after = face_recognition.load_image_file(
