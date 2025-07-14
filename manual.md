@@ -6,7 +6,7 @@
 
 - We have subdivided the face recognition system.
 
-※ Change_history: [2025/07/13]🆙
+※ Change_history: [2025/07/14]🆙
 
 #### Getting started
 
@@ -211,9 +211,9 @@ class Face(threading.Thread):
             around_the_face_a = face_recognition.face_landmarks(
                 my_after, lo_after)
 
-        # Config Folder not found.
+        # Image Folder not found.
         else:
-            raise ValueError("None, Please Check the Config Folder")
+            raise ValueError("None, Please Check the Image Folder")
 
         # golden-eagle version.
         print("golden-eagle_version: " + ga.__version__)
