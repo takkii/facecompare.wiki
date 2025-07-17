@@ -1,3 +1,7 @@
+<div align="right">
+    origin text(English) / <a href="https://github.com/takkii/facecompare/wiki/facecompare_ja">Japanese</a>.
+</div>
+
 ### facecompare
 
 ※ GitHub public repository version.
