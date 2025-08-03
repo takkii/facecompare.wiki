@@ -7,7 +7,7 @@
 
 - [x] 顔認識システムを細分化しました。
 
-#### 更新履歴: [2025/08/02]🆙
+#### 更新履歴: [2025/08/03]🆙
 
 - [x] コメント内、なるべく日本語化をしました。
 
@@ -374,3 +374,19 @@ rm -rf requirements.txt
 > pypiパッケージを使用していて動作しない場合は、
 
 ※ requirements.txt 内の依存ライブラリを解決してみてください。
+
+#### WSL2 / RockyLinux (例)
+
+```markdown
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in 
+"/home/username/.anyenv/envs/pyenv/versions/3.13.5/lib/python3.13/site-packages/cv2/qt/plugins" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: xcb.
+
+[1]    1662 IOT instruction (core dumped)  python run.py
+```
+
+> sudo dnf install qt5-devel
+
+※ 上記コマンドを実行してみてください。きっと動作します。opencv-pythonはqt5に依存しているようです。
