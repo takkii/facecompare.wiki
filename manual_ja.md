@@ -375,7 +375,7 @@ rm -rf requirements.txt
 
 ※ requirements.txt 内の依存ライブラリを解決してみてください。
 
-#### WSL2 / RockyLinux (例)
+#### WSL2 / RockyLinux 公式版 10 (例)
 
 ```markdown
 qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in 
