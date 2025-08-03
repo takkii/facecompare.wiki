@@ -102,6 +102,8 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - [x] このライブラリをinstallする時に解消するライブラリを減らしました。
 
+- [x] ~/golden_eagle_log/ にログを作成するようになりました。
+
 - [x] ユニットテストを意識しました。ただ、ビルドする分数は変わらないと思います。
 
 ※ README、CIテストバッジを設置しましたがプライベートレポジトリなので私以外見れません。
