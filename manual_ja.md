@@ -108,7 +108,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ README、CIテストバッジを設置しましたがプライベートレポジトリなので私以外見れません。
 
-#### v1.0.5.3
+#### v1.0.5.3 (しばらくそのままかずっとそのまま)
 
 - [x] 精度評価を設定できるようにしました。
 
