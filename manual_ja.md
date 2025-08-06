@@ -108,6 +108,16 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ README、CIテストバッジを設置しましたがプライベートレポジトリなので私以外見れません。
 
+#### v1.0.5.3
+
+- [x] 精度評価を設定できるようにしました。
+
+- [x] compare_before_afterの第三引数に直接float型の数字を入れます。
+
+他
+
+※ このライブラリは、設定ファイルになりました。
+
 > unit/facecompare.py
 
 ```python
@@ -251,8 +261,8 @@ class Face(threading.Thread):
         # イヌワシ バージョン
         print("イヌワシ_バージョン: " + ga.__version__)
 
-        # 信頼性の確保
-        ga.compare_before_after(my_before, my_after)
+        # 初期値は0.6で、数値が低いほど顔の比較が厳密になります。
+        ga.compare_before_after(my_before, my_after, 0.32)
 
         # データは特徴量として処理します
         en_b = face_recognition.face_encodings(my_before)[0]
