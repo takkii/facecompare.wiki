@@ -402,11 +402,12 @@ Available platform plugins are: xcb.
 ※ 上記コマンドを実行してみてください。opencv-pythonはqt5に依存しているようです。
 
 ```markdown
+# エラーメッセージ上の方にあるかも
 qt.qpa.xcb: could not connect to display
 ```
 
 ```markdown
-# ~/.zshrc add
+# ~/.zshrcに追加
 export DISPLAY=:0.0
 ```
 
