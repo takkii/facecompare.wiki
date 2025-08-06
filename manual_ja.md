@@ -399,4 +399,22 @@ Available platform plugins are: xcb.
 
 > sudo dnf install qt5-devel
 
-※ 上記コマンドを実行してみてください。きっと動作します。opencv-pythonはqt5に依存しているようです。
+※ 上記コマンドを実行してみてください。opencv-pythonはqt5に依存しているようです。
+
+```markdown
+qt.qpa.xcb: could not connect to display
+```
+
+```markdown
+# ~/.zshrc add
+export DISPLAY=:0.0
+```
+
+```markdown
+# .wslconfigから削除
+guiApplications=false
+```
+
+> wsl --shutdown
+
+※ GUIアプリケーションをWSL2で実行できないとき、私の環境では上記コマンドで起動しました。
