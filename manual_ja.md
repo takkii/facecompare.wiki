@@ -114,7 +114,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - [x] compare_before_afterの第三引数に直接float型の数字を入れます。
 
-他
+- [x] '~/golden_eagle/d.log'とログファイルを出力するようにしました。
 
 ※ このライブラリは、設定ファイルになりました。
 
