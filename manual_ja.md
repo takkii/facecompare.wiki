@@ -7,7 +7,7 @@
 
 - [x] 顔認識システムを細分化しました。
 
-#### 更新履歴: [2025/08/07]🆙
+#### 更新履歴: [2025/08/08]🆙
 
 - [x] コメント内、なるべく日本語化をしました。
 
@@ -112,7 +112,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - [x] 精度評価を設定できるようにしました。
 
-- [x] compare_before_afterの第三引数に直接float型の数字を入れます。
+- [x] compare_before_afterの第三引数にfloat型の浮動小数点数を入れます。
 
 - [x] '~/golden_eagle/d.log'とログファイルを出力するようにしました。
 
@@ -169,8 +169,8 @@ class Face(threading.Thread):
         print('\n')
         print("イヌワシ_バージョン: " + ga.__version__)
 
-        # 信頼性の確保
-        ga.compare_before_after(my_before, my_after)
+        # 初期値は0.6で、数値が低いほど顔の比較が厳密になります。
+        ga.compare_before_after(my_before, my_after, 0.32)
 
 
 # try ~ except ~ finally.
