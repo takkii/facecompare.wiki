@@ -2,7 +2,7 @@
     <a href="https://github.com/takkii/facecompare/wiki">原文(英語)</a> / 日本語
 </div>
 
-### ようこそ、facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare_ja) / golden-eagle [wiki](https://github.com/takkii/facecompare/wiki/manual_ja).
+### ようこそ、facecompare.
 
 ```markdown
 イヌワシは石川県の県鳥です。
