@@ -7,7 +7,7 @@
 
 - [x] 顔認識システムを細分化しました。
 
-#### 更新履歴: [2025/08/08]🆙
+#### 更新履歴: [2025/08/15]🆙
 
 - [x] コメント内、なるべく日本語化をしました。
 
@@ -355,8 +355,9 @@ class Face(threading.Thread):
 try:
     thread = Face()
     thread.run()
-# カスタム例外をスローします
+# 顔写真の精度が高い例外を捕捉します。
 except ValueError as ext:
+    print("Use a recent photo of your face.")
     print(ext)
     raise RuntimeError from None
 
