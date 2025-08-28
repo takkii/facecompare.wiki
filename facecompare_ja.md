@@ -1,5 +1,5 @@
 <div align="right">
-    <a href="https://github.com/takkii/facecompare/wiki/facecompare">原文(英語)</a> / 日本語.
+    <a href="https://github.com/takkii/facecompare/wiki/facecompare">原文(英語)</a> / 日本語 (<a href="https://github.com/takkii/facecompare/blob/main/wiki/facecompare_ja.md">HEAD</a>) / 日本語.
     <p>※ 英文を一部加筆し、日本語化しました。</p>
 </div>
 
