@@ -1,5 +1,5 @@
 <div align="right">
-    origin text (English) / English (<a href="https://github.com/takkii/facecompare/blob/main/wiki/Home.md">HEAD</a>) / <a href="https://github.com/takkii/facecompare/wiki/Home_ja">Japanese</a>
+     English (origin) / English (<a href="https://github.com/takkii/facecompare/blob/main/wiki/Home.md">HEAD</a>) / <a href="https://github.com/takkii/facecompare/wiki/Home_ja">Japanese</a>
 </div>
 
 ### Welcome to the facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare) / golden-eagle [wiki](https://github.com/takkii/facecompare/wiki/manual).
