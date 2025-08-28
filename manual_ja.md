@@ -1,6 +1,6 @@
 <div align="right">
     英語 (<a href="https://github.com/takkii/facecompare/wiki/manual">原文</a>) / 日本語 / 日本語 (<a href="https://github.com/takkii/facecompare/blob/main/wiki/manual_ja.md">HEAD</a>)
-    <p> ※ 英語の文章を加筆し、日本語化しました。</p>
+    <p> ※ 英文を加筆し、日本語化しました。</p>
 </div>
 
 ### イヌワシ
