@@ -1,5 +1,5 @@
 <div align="right">
-    origin text(English) / English (<a href="https://github.com/takkii/facecompare/blob/main/wiki/facecompare.md">HEAD</a>) / <a href="https://github.com/takkii/facecompare/wiki/facecompare_ja">Japanese</a>
+    English (origin) / English (<a href="https://github.com/takkii/facecompare/blob/main/wiki/facecompare.md">HEAD</a>) / <a href="https://github.com/takkii/facecompare/wiki/facecompare_ja">Japanese</a>
 </div>
 
 ### facecompare
