@@ -1,5 +1,4 @@
 <div align="right">
-    <a href="https://github.com/takkii/facecompare/wiki/manual">原文(英語)</a> / 日本語
     <p> ※ 原文(英語)を加筆し、日本語化しました。</p>
 </div>
 
@@ -7,7 +6,7 @@
 
 - [x] 顔認識システムを細分化しました。
 
-#### 更新履歴: [2025/08/15]🆙
+#### 更新履歴: [2025/08/24]🆙
 
 - [x] コメント内、なるべく日本語化をしました。
 
@@ -85,8 +84,6 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - 内部構造がリファクタリングされました。
 
-※ 顔写真の精度評価や信頼性の担保のためなどにご利用ください。
-
 > 動作しない場合は、Pythonコードを自分で修正してください。
 
 ※ WSL2でユーザテスト済み、run.py。(確認したバージョン: v1.0.0 ~ v1.0.5.1)
@@ -94,8 +91,8 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 #### v1.0.5.1
 
 ```markdown
-例えば、ユニットテストに使用できます。
-用途、現在作業している人物が同一人物であるかどうかを確認するために使います。
+例えば、ユニットテストやGitHub Actionsなどに使用できます。
+用途、現在作業している人物が同一人物であるかどうかを確認するためなどに使います。
 ```
 
 #### v1.0.5.2
@@ -118,7 +115,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ➙ golden_eagleフォルダがなければホームディレクトリに作成してください。
 
-※ バージョンアップ後、このライブラリは設定ファイルになりました。
+※ このライブラリは設定ファイルになりました。通常、使用者が数値をセットしてください。
 
 > unit/facecompare.py
 
