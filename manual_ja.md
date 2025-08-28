@@ -1,4 +1,5 @@
 <div align="right">
+    <a href="https://github.com/takkii/facecompare/wiki/manual">原文(英語)</a> / 日本語
     <p> ※ 原文(英語)を加筆し、日本語化しました。</p>
 </div>
 
