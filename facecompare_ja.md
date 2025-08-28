@@ -1,6 +1,6 @@
 <div align="right">
     英語 (<a href="https://github.com/takkii/facecompare/wiki/facecompare">原文</a>) / 日本語 (<a href="https://github.com/takkii/facecompare/blob/main/wiki/facecompare_ja.md">HEAD</a>) / 日本語.
-    <p>※ 英文を一部加筆し、日本語化しました。</p>
+    <p>※ 英文を加筆し、日本語化しました。</p>
 </div>
 
 ### facecompare
