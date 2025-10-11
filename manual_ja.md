@@ -128,7 +128,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - ＊依存ライブラリ、Python3.14.0に対応していないことを確認。
 
-＊opencv-python内numpyのバージョンが古いままです。Python3.13.8を使ってください。
+＊opencv-python/numpyのバージョンが古いままです。Python3.13.8を使ってください。
 
 ※ 今後も、定期的にメンテナンスします。
 
