@@ -118,7 +118,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ このライブラリは設定ファイルになりました。通常、使用者が数値をセットしてください。
 
-#### v1.0.5.4 (定期メンテナンス)
+#### v1.0.5.4 (定期メンテナンス)🔄
 
 - Black Formatter(vscode)、Pythonファイルのコードフォーマット。
 
