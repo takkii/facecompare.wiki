@@ -126,6 +126,10 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 - GitHub Actions、プライベートレポジトリ側解除。
 
+- ＊依存ライブラリ、Python3.14.0に対応していないことを確認。
+
+＊opencv-pythonまわりがまだ未対応です。Python3.13.8を使ってください。
+
 ※ 今後も、定期的にメンテナンスします。
 
 > unit/facecompare.py
