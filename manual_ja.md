@@ -134,6 +134,14 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 ※ 今後も、定期的にメンテナンスします。
 
+#### v1.0.5.5 デザイン変更🎨
+
+- 線の色、ピンク → グリーンに変更しました。
+
+- 線の太さ、2 → 3に数字を上げました。
+
+※ 顔認識後の線を見やすくするための変更です。
+
 > unit/facecompare.py
 
 ```python
