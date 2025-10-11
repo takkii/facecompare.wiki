@@ -126,8 +126,6 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 > UnicodeDecodeError: 'cp932' codec can't decode byte 0x9e in position 361: illegal multibyte sequence
 
-- GitHub Actions、プライベートレポジトリ側解除し停止しました。
-
 - ＊依存ライブラリ、Python3.14.0に対応していないことを確認。
 
 ```markdown
@@ -145,6 +143,8 @@ numpy 2.3.3 # 最新、python3.14.0に対応
 - 線の色、ピンク → グリーンに変更しました。
 
 - 線の太さ、2 → 3に数字を上げました。
+
+- GitHubで公開しました。[公開先](https://github.com/takkii/golden_eagle)。
 
 ※ 顔認識後の線を見やすくするための変更です。
 
