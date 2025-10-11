@@ -120,7 +120,7 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 #### v1.0.5.4 (定期メンテナンス)🔄
 
-- Black Formatter(vscode)、Pythonファイルのコードフォーマットを各ファイルに適用しました。
+- Black Formatter(vscode)、Pythonのコードフォーマットを各ファイルに適用しました。
 
 - README.md、GitHubActionバッジのリンク削除。メッセージを調整しました。(cp932対策)
 
