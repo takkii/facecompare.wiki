@@ -120,15 +120,17 @@ lo_after = face_recognition.face_locations(my_after, model='cnn')
 
 #### v1.0.5.4 (定期メンテナンス)🔄
 
-- Black Formatter(vscode)、Pythonファイルのコードフォーマット。
+- Black Formatter(vscode)、Pythonファイルのコードフォーマットを各ファイルに適用しました。
 
-- README.md、メッセージ調整。リンクの貼り直し。
+- README.md、GitHubActionバッジのリンク削除。メッセージを調整しました。(cp932対策)
 
-- GitHub Actions、プライベートレポジトリ側解除。
+> UnicodeDecodeError: 'cp932' codec can't decode byte 0x9e in position 361: illegal multibyte sequence
+
+- GitHub Actions、プライベートレポジトリ側解除し停止しました。
 
 - ＊依存ライブラリ、Python3.14.0に対応していないことを確認。
 
-＊opencv-python/numpyのバージョンが古いままです。Python3.13.8を使ってください。
+> ＊opencv-python/numpyのバージョンが古いままです。Python3.13.8を使ってください。
 
 ※ 今後も、定期的にメンテナンスします。
 
