@@ -2,7 +2,7 @@
     英語 (<a href="https://github.com/takkii/facecompare/wiki">原文</a>) /  日本語 (<a href="https://github.com/takkii/facecompare/blob/main/wiki/Home_ja.md">HEAD</a>) / 日本語
 </div>
 
-### ようこそ、facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare_ja)
+### ようこそ、facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare_ja).
 
 ```markdown
 イヌワシは石川県の県鳥です。
