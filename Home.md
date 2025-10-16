@@ -2,7 +2,7 @@
      English (origin) / English (<a href="https://github.com/takkii/facecompare/blob/main/wiki/Home.md">HEAD</a>) / <a href="https://github.com/takkii/facecompare/wiki/Home_ja">Japanese</a>
 </div>
 
-### Welcome to the facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare)
+### Welcome to the facecompare [wiki](https://github.com/takkii/facecompare/wiki/facecompare).
 
 ```markdown
 The golden eagle is the prefectural bird of Ishikawa Prefecture.
